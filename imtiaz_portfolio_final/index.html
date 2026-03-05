@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Imtiaz Khan Ifti | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: #020617;
+            position: sticky;
+            top: 0;
+        }
+
+        nav h2 {
+            color: #ff4b2b;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ff4b2b;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 100px 10%;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .hero-text h1 {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        .hero-text span {
+            color: #ff4b2b;
+        }
+
+        .hero-text p {
+            color: #cbd5f5;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ff4b2b;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #e63e20;
+        }
+
+        .profile img {
+            width: 300px;
+            border-radius: 20px;
+        }
+
+        .exp-card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            width: 200px;
+            margin-top: 25px;
+        }
+
+        .exp-card span {
+            font-size: 40px;
+            color: #ff4b2b;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            max-width: 700px;
+            margin: auto;
+            border-collapse: collapse;
+            background: #1e293b;
+        }
+
+        th,
+        td {
+            padding: 14px;
+            border: 1px solid #334155;
+            text-align: center;
+        }
+
+        th {
+            background: #ff4b2b;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .skill-box {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .skill-box:hover {
+            transform: translateY(-8px);
+            background: #334155;
+        }
+
+        .project-card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 500px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+            color: #ff4b2b;
+        }
+
+        .contact-box {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 500px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .github-btn {
+            display: inline-block;
+            margin-top: 15px;
+            background: #24292e;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .github-btn:hover {
+            background: #ff4b2b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            margin-top: 40px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Ifti</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+
+        <div class="hero-text">
+            <h1>Hi, I'm <span>Imtiaz Khan Ifti</span></h1>
+            <p>
+                CSE Student at International Islamic University Chittagong.
+                Interested in Data Science, Machine Learning and Software Development.
+            </p>
+
+            <a class="btn" href="#contact">Contact Me</a>
+
+            <div class="exp-card">
+                <span>2</span><br>
+                Years Coding Experience
+            </div>
+
+        </div>
+
+        <div class="profile">
+            <img src="profile.png" alt="Imtiaz Khan Ifti">
+        </div>
+
+    </div>
+
+    <section id="education">
+        <h2 class="section-title">Education</h2>
+
+        <table>
+            <tr>
+                <th>Institution</th>
+                <th>Degree</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>Sanowara Islam Boys High School</td>
+                <td>High School</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>Hajera Taju Degree College</td>
+                <td>College</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>International Islamic University Chittagong</td>
+                <td>BSc in CSE</td>
+                <td>2024 - Present</td>
+            </tr>
+
+        </table>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills">
+            <div class="skill-box">
+                <h3>C</h3>
+            </div>
+            <div class="skill-box">
+                <h3>C++</h3>
+            </div>
+            <div class="skill-box">
+                <h3>Python</h3>
+            </div>
+            <div class="skill-box">
+                <h3>Database</h3>
+            </div>
+            <div class="skill-box">
+                <h3>Machine Learning</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="project">
+        <h2 class="section-title">University Project</h2>
+
+        <div class="project-card">
+            <h3>Expense Tracker</h3>
+            <p>
+                A Java based expense tracker application developed for my university project.
+                It allows users to record expenses, manage budgets and view reports.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-box">
+            <p>Email: imtiazkifti522@gmail.com</p>
+            <p>Phone: 01872504139</p>
+
+            <a class="github-btn" href="https://github.com/Imtiazkhan522" target="_blank">
+                Visit My GitHub
+            </a>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Imtiaz Khan Ifti | Portfolio</p>
+    </footer>
+
+</body>
+
+</html>
